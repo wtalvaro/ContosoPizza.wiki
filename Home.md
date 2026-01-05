@@ -4,9 +4,7 @@ O **ContosoPizza** é uma aplicação web desenvolvida em **ASP.NET Core 10** pa
 
 ## 📑 Índice
 1. [Instalação e Configuração](https://github.com/wtalvaro/ContosoPizza/wiki/Instalacao)
-2. [Arquitetura do Sistema](https://github.com/wtalvaro/ContosoPizza/wiki/Arquitetura)
 3. [Guia para Desenvolvedores](https://github.com/wtalvaro/ContosoPizza/wiki/Contribuicao)
-4. [Automação (GitHub Actions)](https://github.com/wtalvaro/ContosoPizza/wiki/GitHub-Actions)
 
 ## 🛠 Tecnologias Utilizadas
 * **Linguagem:** C# 14
